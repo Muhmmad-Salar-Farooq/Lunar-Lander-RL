@@ -85,7 +85,7 @@ Mnih et al., *Human-level control through deep reinforcement learning*, Nature, 
 ## 👤 Author
 
 **Your Name**
-[LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+[LinkedIn](www.linkedin.com/in/muhammad-salar-farooq-b808113aa) · [GitHub](https://github.com/Muhmmad-Salar-Farooq)
 
 ---
 
