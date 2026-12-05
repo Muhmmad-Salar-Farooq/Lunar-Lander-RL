@@ -8,7 +8,7 @@ Built from scratch in PyTorch, based on DeepMind's DQN paper, and trained entire
 
 ## 🎬 Demo
 
-> Add your video or GIF here: `demo/lunar_lander.mp4`
+>Video mp4 file is also in Repo
 
 ---
 
